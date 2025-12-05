@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Todo App</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-white p-2 m-2">
+    <div class="w-full p-4 bg-green-200 rounded-lg">
+        <h1 class="font-bold text-center items-center"> Todo App</h1>
+
+        <div class="flex flex-col gap-3 items-center max-w-lg mx-auto">
+            <input type="text" placeholder="Your todo" id="text-todo" 
+            class=" bg-white p-2 mt-2 rounded-lg border-2 border-soild focus:outline-none">
+            <button class=" bg-green-400 hover:bg-green-800 p-3 m-2 rounded-lg text-white" id="add-btn" >Add</button>   
+        </div>
+
+        <div id="todo-list"></div>
+    </div>
+    <script src="./app.js"></script>
+</body >
+</html>
